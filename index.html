@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+</head>
+<body>
+
+<a href="#conteudo-principal" class="visually-hidden-focusable p-3">
+    Pular para o conteúdo principal
+</a>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">
+            <strong>Portifólio</strong>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Alternar navegação">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="imagens_prompts.html">Imagens Prompts</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="glitch_art.html">Glitch Art</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="css_art.html">CSS Art</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<main id="conteudo-principal" class="container mt-5" tabindex="-1">
+    <div class="row">
+        <h1 class="display-5 text-center">Olá, seja bem vindo ao portifólio <span style="font-weight:bold;">Art&Tech</span></h1> <br>
+        <h4 class="mt-5 text-center">
+            Neste site você encontra apresentações de imagens de diferentes tipos e formas, <br>
+            com foco em apresentar a relação entre a tecnologia e a arte. Apresentaremos <br>
+            imagens com dimensões 10x10, imagens no estilo glitch art, e até ilustrações geradas <br>
+            100% com código, usando html e css.
+        </h4>
+    </div>
+
+    <section id="equipe" class="mt-5" aria-labelledby="titulo-equipe">
+        <div class="d-flex flex-column justify-content-center align-items-center">
+            <div class="col-12 text-center mb-5">
+                <h2 id="titulo-equipe">Quem somos</h2>
+            </div>
+
+            <div class="col-12 col-md-8 col-lg-6 mb-5 text-center">
+                <img src="img/marcio.jpg"
+                     alt="Foto de perfil de Márcio"
+                     class="rounded-circle img-fluid shadow-sm border border-2 border-light"
+                     style="min-height: 100px;max-height: 300px; object-fit: cover;">
+
+                <h3 class="font-monospace mt-3 fs-4">Márcio Robert <br>TSI <br>4°/5° bloco</h3>
+            </div>
+
+            <div class="col-12 col-md-8 col-lg-6 mb-5 text-center">
+                <img src="img/vitor_lucas.jpg"
+                     alt="Foto de perfil de Vitor Lucas"
+                     class="rounded-circle img-fluid shadow-sm border border-2 border-light"
+                     style="min-height: 100px;max-height: 300px; object-fit: cover;">
+
+                <h3 class="font-monospace mt-3 fs-4">Vitor Lucas<br>TSI <br>4°/5° bloco</h3>
+            </div>
+
+            <div class="col-12 col-md-8 col-lg-6 mb-5 text-center">
+                <img src="img/jv.jpg"
+                     alt="Foto de perfil de João Victor"
+                     class="rounded-circle img-fluid shadow-sm border border-2 border-light"
+                     style="min-height: 100px;max-height: 300px; object-fit: cover;">
+
+                <h3 class="font-monospace mt-3 fs-4">João Victor<br>TSI <br>4°/5° bloco</h3>
+            </div>
+
+            <div class="col-12 col-md-8 col-lg-6 mb-5 text-center">
+                <img src="img/luis.jpg"
+                     alt="Foto de perfil de Luis"
+                     class="rounded-circle img-fluid shadow-sm border border-2 border-light"
+                     style="min-height: 100px;max-height: 300px;     object-fit: cover;">
+
+                <h3 class="font-monospace mt-3 fs-4">Luis Felipe<br>TSI <br>4°/5° bloco</h3>
+            </div>
+
+        </div>
+    </section>
+
+    <nav aria-label="Navegação entre páginas da aplicação" class="mt-5 mb-4">
+        <ul class="pagination justify-content-center">
+            <li class="page-item" id="item-voltar">
+                <a class="page-link" href="#" id="btn-voltar" aria-label="Página anterior">
+                    <span aria-hidden="true">&laquo; Voltar</span>
+                </a>
+            </li>
+
+            <li class="page-item" id="item-avancar">
+                <a class="page-link" href="#" id="btn-avancar" aria-label="Próxima página">
+                    <span aria-hidden="true">Avançar &raquo;</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+    <script src="navegacao.js"></script>
+
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"  crossorigin="anonymous"></script>
+</body>
+</html>

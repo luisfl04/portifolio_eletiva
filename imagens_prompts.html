@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prompts</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+</head>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">
+            <strong>Portifólio</strong>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Alternar navegação">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="imagens_prompts.html">Imagens Prompts</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="glitch_art.html">Glitch Art</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="css_art.html">CSS Art</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<body>
+    <section id="galeria-esquemas" class="container mt-5 mb-5" aria-labelledby="titulo-galeria">
+        <div class="row justify-content-center">
+            <div class="col-12 text-center">
+                <h2 id="titulo-galeria" class="display-6 mb-4">Imagens geradas com IA</h2>
+            </div>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-12 col-md-10 col-lg-8">
+
+                <div id="carouselEsquemasDados" class="carousel slide shadow-sm rounded border" data-bs-ride="false" data-bs-interval="false">
+
+                    <div class="carousel-inner">
+
+                        <div class="carousel-item active" data-bs-caption="Uma das idéias do site é apresentar imagens geradas por inteligência artificial... Portanto, crie uma imagem que represente um monitor que está renderizando um diagrama de entidade relacionamento.">
+                            <img src="img/first_prompt.png" class="d-block w-100 img-fluid" alt="Diagrama de Banco de Dados de um e-commerce em um monitor.">
+                        </div>
+
+                        <div class="carousel-item" data-bs-caption="Melhore a nitidez dos cards renderizados na tela. ">
+                            <img src="img/second_prompt.png" class="d-block w-100 img-fluid" alt="Imagem Placeholder 2.">
+                        </div>
+
+                        <div class="carousel-item" data-bs-caption="Ajuste a iluminação, tendo em vista obter mais contraste.">
+                            <img src="img/thirth_prompt.png" class="d-block w-100 img-fluid" alt="Imagem Placeholder 3.">
+                        </div>
+
+                        <div class="carousel-item" data-bs-caption="Melhore as cores dos cards do diagrama. ">
+                            <img src="img/fourth_prompt.png" class="d-block w-100 img-fluid" alt="Imagem Placeholder 3.">
+                        </div>
+
+                        <div class="carousel-item" data-bs-caption="Melhore as sombras implementadas no fundo.">
+                            <img src="img/fifth_prompt.png" class="d-block w-100 img-fluid" alt="Imagem Placeholder 3.">
+                        </div>
+
+                    </div>
+
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselEsquemasDados" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Anterior</span>
+                    </button>
+
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselEsquemasDados" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Próximo</span>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="row justify-content-center mt-3">
+            <div class="col-12 col-md-10 col-lg-8">
+                <div id="areaLegendaCarousel" class="p-3 bg-light border rounded text-center text-muted font-monospace" aria-live="polite">
+                    Carregando legenda...
+                </div>
+            </div>
+        </div>
+
+    </section>
+    
+    <section>
+        <h2 class="text-center mb-5 font-bold">
+            Imagens pixeladas geradas no paint
+        </h2>
+        
+        <div class="container d-flex justify-content-center align-items-center flex-column">
+            <h3>
+                Imagem com 10x10 pixels
+            </h3>
+            <img src="img/escudo_10x10.png" class="d-block  img-fluid" style="width: 200px; height: 200px;">
+        </div>
+
+        <div class="container d-flex justify-content-center align-items-center flex-column">
+            <h3>
+                Imagem com 100x100 pixels
+            </h3>
+            <img src="img/escudo_100x100.png" class="d-block img-fluid" style="width: 200px; height: 200px;">
+        </div>
+
+    </section>
+
+</body>
+
+<nav aria-label="Navegação entre páginas da aplicação" class="mt-5 mb-4">
+    <ul class="pagination justify-content-center">
+        <li class="page-item" id="item-voltar">
+            <a class="page-link" href="#" id="btn-voltar" aria-label="Página anterior">
+                <span aria-hidden="true">&laquo; Voltar</span>
+            </a>
+        </li>
+
+        <li class="page-item" id="item-avancar">
+            <a class="page-link" href="#" id="btn-avancar" aria-label="Próxima página">
+                <span aria-hidden="true">Avançar &raquo;</span>
+            </a>
+        </li>
+    </ul>
+</nav>
+<script src="navegacao.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+</html>
